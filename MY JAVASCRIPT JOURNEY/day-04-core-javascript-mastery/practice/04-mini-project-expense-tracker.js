@@ -1,12 +1,12 @@
 
 // SMART EXPENSE & BUDGET TRACKER
 
-// STEP 01: Budget Setup
+//  Budget Setup
 
 const MONTHLY_BUDGET = 1000;
 
 
-// STEP 02: Add Expense using push()
+//Add Expense using push()
 
 function addExpense(list, amount) {
     list.push(amount);
@@ -14,7 +14,7 @@ function addExpense(list, amount) {
 }
 
 
-// STEP 03: Undo Last Expense using pop()
+//  Undo Last Expense using pop()
 
 function undoLastExpense(list) {
     let removedExpense = list.pop();
@@ -22,12 +22,12 @@ function undoLastExpense(list) {
 }
 
 
-// STEP 04: includes(), indexOf() and slice()
+//  includes(), indexOf() and slice()
 
 // These methods will be used inside the final report.
 
 
-// STEP 05: Calculate Valid Total using for Loop
+//  Calculate Valid Total using for Loop
 
 function calculateValidTotal(list) {
     let total = 0;
@@ -44,7 +44,7 @@ function calculateValidTotal(list) {
 }
 
 
-// STEP 06: Process Pending Bills using while
+//  Process Pending Bills using while
 
 function processBillQueue(currentTotal, queue, limit) {
     let i = 0;
@@ -70,15 +70,14 @@ function processBillQueue(currentTotal, queue, limit) {
     return total;
 }
 
-
-// STEP 07: Find High Expenses using Arrow Function
+// Find High Expenses using Arrow Function
 
 const getHighExpenses = (list, minAmount = 100) => {
     return list.filter(amount => amount >= minAmount);
 };
 
 
-// STEP 08: Format Receipts using filter(), map() and forEach()
+//  Format Receipts using filter(), map() and forEach()
 
 function formatReceipts(list) {
     let validExpenses = list.filter(amount => amount !== 0);
@@ -93,7 +92,7 @@ function formatReceipts(list) {
 }
 
 
-// STEP 09: Final Report & Function Hoisting
+// Final Report & Function Hoisting
 
 // Function call before declaration
 runBudgetReport();

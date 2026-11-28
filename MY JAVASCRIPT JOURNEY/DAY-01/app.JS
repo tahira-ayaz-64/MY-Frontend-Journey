@@ -1,8 +1,12 @@
 console.log("TAHIRA AYAZ");
 console.log("WELCOME TO KASHMIR");
 console.log("HERE I START MY JAVASCRIPT JOURNEY");
-// TWO DOUBLE LINES ARE USED FOR COMMENTS IN JAVASCRIPT.(SINGLE LINE COMMENTS)
-/*  THE /* IS USED FOR MULTI LINES COMMENTS .*/
+// This is a single-line comment.
+
+/*
+This is a multi-line comment.
+It can contain multiple lines.
+*/
 console.log(10+5);
 console.log(10-5);
 console.log(10*5);

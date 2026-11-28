@@ -15,3 +15,5 @@ console.log(typeof studentage);
 console.log(typeof isStudent);
 console.log(typeof universityname);
 console.log(typeof semester);
+
+console.log(`MY name is ${studentname}.I am ${studentage} years old .`)
