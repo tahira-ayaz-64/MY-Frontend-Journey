@@ -1,0 +1,23 @@
+
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+}
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+#user-data {
+    background-color: #f0f4f8;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+    border-radius: 10px;
+}
